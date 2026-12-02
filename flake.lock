@@ -7,14 +7,17 @@
         ]
       },
       "locked": {
-        "lastModified": 1796170906,
-        "narHash": "sha256-B9pawLx2YkaJccy0THSSBHXQZzWKy6+S4vetnpkAT4s=",
-        "path": "/home/hoppxi/devspace/lawnch/lawnch",
-        "type": "path"
+        "lastModified": 1796209838,
+        "narHash": "sha256-Tgr1IHdo0lK+T0KzU9K9deUOz1jeI39PmxRQHmM76/M=",
+        "owner": "hoppxi",
+        "repo": "lawnch",
+        "rev": "1558c12b3ee45464048c52b6ec922f2312507676",
+        "type": "github"
       },
       "original": {
-        "path": "/home/hoppxi/devspace/lawnch/lawnch",
-        "type": "path"
+        "owner": "hoppxi",
+        "repo": "lawnch",
+        "type": "github"
       }
     },
     "lawnch-modules": {
@@ -25,14 +28,17 @@
         ]
       },
       "locked": {
-        "lastModified": 1796142648,
-        "narHash": "sha256-K+Oce1f9YiMN2MZCcyi7YaxEOrBm206VQYYEQ4TyVP0=",
-        "path": "/home/hoppxi/devspace/lawnch/lawnch-modules",
-        "type": "path"
+        "lastModified": 1796210643,
+        "narHash": "sha256-WsEpfebGnIN5ddwB6CoGNgNR0yA2XXyA/93v6KbX0tQ=",
+        "owner": "hoppxi",
+        "repo": "lawnch-modules",
+        "rev": "b13b49466eff4aa08f884bb9f6d2ba96777aae04",
+        "type": "github"
       },
       "original": {
-        "path": "/home/hoppxi/devspace/lawnch/lawnch-modules",
-        "type": "path"
+        "owner": "hoppxi",
+        "repo": "lawnch-modules",
+        "type": "github"
       }
     },
     "lawnch_2": {
@@ -43,14 +49,17 @@
         ]
       },
       "locked": {
-        "lastModified": 1796139441,
-        "narHash": "sha256-f48rJB22HNqwm0etu1OtSo27CC3z+JNchBPuVvYa8wU=",
-        "path": "/home/hoppxi/devspace/lawnch/lawnch",
-        "type": "path"
+        "lastModified": 1796209838,
+        "narHash": "sha256-Tgr1IHdo0lK+T0KzU9K9deUOz1jeI39PmxRQHmM76/M=",
+        "owner": "hoppxi",
+        "repo": "lawnch",
+        "rev": "1558c12b3ee45464048c52b6ec922f2312507676",
+        "type": "github"
       },
       "original": {
-        "path": "/home/hoppxi/devspace/lawnch/lawnch",
-        "type": "path"
+        "owner": "hoppxi",
+        "repo": "lawnch",
+        "type": "github"
       }
     },
     "nixpkgs": {
