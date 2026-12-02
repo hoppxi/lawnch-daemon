@@ -1,0 +1,43 @@
+# Location: $XDG_CONFIG_HOME/lawnchd/config.toml
+
+[general]
+client-id = "lawnchd"
+locale = ""
+resolve-icons = true
+# module-dirs = ["~/.local/lib", "/usr/local/lib"]
+
+[general.icon]
+theme = "Papirus-Dark"
+dirs = ["~/.nix-profile/share/icons/hicolor", "/usr/share/icons"]
+
+[general.history]
+enable = true
+max-size = 100
+
+[general.pins]
+enable = true
+
+[results]
+limit = 50
+
+[launch]
+# Client terminal policy used when activating LAWNCH_ACTION_EXEC with in_terminal=true
+terminal = "auto"
+terminal-flag = "-e"
+wrapper = ""
+
+[routing]
+# Empty default-modules queries all enabled ABI-compatible modules.
+default-modules = []
+forced-modules = []
+
+# Optional client-owned prefix routing (only used when IPC caller does not specify module/modules):
+# [routing.triggers]
+# ":app" = "app"
+# ":calc" = "calculator"
+# "=" = "calculator"
+
+# Per-module overrides (enable/disable and key/value settings):
+# [module.powermenu]
+# enable = true
+# order = ["lockscreen", "shutdown", "reboot"]

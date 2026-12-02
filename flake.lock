@@ -1,0 +1,82 @@
+{
+  "nodes": {
+    "lawnch": {
+      "inputs": {
+        "nixpkgs": [
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1796170906,
+        "narHash": "sha256-B9pawLx2YkaJccy0THSSBHXQZzWKy6+S4vetnpkAT4s=",
+        "path": "/home/hoppxi/devspace/lawnch/lawnch",
+        "type": "path"
+      },
+      "original": {
+        "path": "/home/hoppxi/devspace/lawnch/lawnch",
+        "type": "path"
+      }
+    },
+    "lawnch-modules": {
+      "inputs": {
+        "lawnch": "lawnch_2",
+        "nixpkgs": [
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1796142648,
+        "narHash": "sha256-K+Oce1f9YiMN2MZCcyi7YaxEOrBm206VQYYEQ4TyVP0=",
+        "path": "/home/hoppxi/devspace/lawnch/lawnch-modules",
+        "type": "path"
+      },
+      "original": {
+        "path": "/home/hoppxi/devspace/lawnch/lawnch-modules",
+        "type": "path"
+      }
+    },
+    "lawnch_2": {
+      "inputs": {
+        "nixpkgs": [
+          "lawnch-modules",
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1796139441,
+        "narHash": "sha256-f48rJB22HNqwm0etu1OtSo27CC3z+JNchBPuVvYa8wU=",
+        "path": "/home/hoppxi/devspace/lawnch/lawnch",
+        "type": "path"
+      },
+      "original": {
+        "path": "/home/hoppxi/devspace/lawnch/lawnch",
+        "type": "path"
+      }
+    },
+    "nixpkgs": {
+      "locked": {
+        "lastModified": 1795911899,
+        "narHash": "sha256-OKvZpNQnLc24N/vuklyiHDYmFT4ZQRb5b3Rovh1/Hkg=",
+        "owner": "nixos",
+        "repo": "nixpkgs",
+        "rev": "e713fda5ec9fad59317d86214b1ee646a11896ea",
+        "type": "github"
+      },
+      "original": {
+        "owner": "nixos",
+        "ref": "nixos-unstable",
+        "repo": "nixpkgs",
+        "type": "github"
+      }
+    },
+    "root": {
+      "inputs": {
+        "lawnch": "lawnch",
+        "lawnch-modules": "lawnch-modules",
+        "nixpkgs": "nixpkgs"
+      }
+    }
+  },
+  "root": "root",
+  "version": 7
+}
